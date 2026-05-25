@@ -31,13 +31,7 @@ This project is a comprehensive, end-to-end data analytics solution built entire
 
 ---
 
-## 📈 Key Insights from the Model
-* **Revenue Vector:** Baseline cross-category retail sales are projected to grow by **23.37%** from Month 12 ($₹1.20$ Cr) to Month 15 ($₹1.49$ Cr).
-* **Risk Envelope:** The statistical model establishes a performance ceiling near $₹1.99$ Cr and a baseline floor near $₹98.66$ Lakhs by Month 15 based on historical variance patterns in the Electronics and Fashion sectors.
-
----
-
 ## 📂 Repository Structure
 * `PROJECT.xlsx` - The core interactive workbook containing all analytical sheets (Dashboard, Analysis, Lookups, Forecast).
 * `README.md` - Technical project documentation and executive summary.
-*
+
