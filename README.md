@@ -13,7 +13,7 @@ This project is a comprehensive, end-to-end data analytics solution built entire
 * Designed with a clean, modern dark-mode user interface optimized for high-level corporate reporting and quick scannability.
 
 ### 2. Workflow Automation (VBA / Macros)
-* Engineered an automated **Report Refresh Macro** assigned to an interactive dashboard control button (`RESET VIEW` / `REFRESH`).
+* Engineered an automated **Report Refresh Macro** assigned to an interactive dashboard control button (`RESET VIEW`).
 * Developed script logic to clear active slicer filters, update all underlying Pivot Tables, and recalculate financial models in a single click, eliminating manual maintenance and optimizing user workflow.
 
 
