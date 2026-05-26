@@ -12,20 +12,25 @@ This project is a comprehensive, end-to-end data analytics solution built entire
 * Built using **Pivot Tables**, **Pivot Charts**, and **Slicers** to allow dynamic cross-filtering by Region, Product Category, and Month.
 * Designed with a clean, modern dark-mode user interface optimized for high-level corporate reporting and quick scannability.
 
-### 2. Data Engineering & Integration (Power Query)
+### 2. Workflow Automation (VBA / Macros)
+* Engineered an automated **Report Refresh Macro** assigned to an interactive dashboard control button (`RESET VIEW` / `REFRESH`).
+* Developed script logic to clear active slicer filters, update all underlying Pivot Tables, and recalculate financial models in a single click, eliminating manual maintenance and optimizing user workflow.
+
+
+### 3. Data Engineering & Integration (Power Query)
 * Utilized **Power Query** to perform an inner join/merge between the raw `Sales Data` and `Product Master` datasets using `Product ID` as the primary key.
 * Cleaned, transformed, and normalized the data to construct a unified, high-integrity `Master Data` source sheet.
 
-### 3. Advanced Analytical Formulas
+### 4. Advanced Analytical Formulas
 * **2D Dynamic Lookups:** Implemented nested `INDEX`, `MATCH`, and `XMATCH` functions on the `Lookups` sheet to dynamically retrieve specific product attributes based on real-time user selections.
 * **Dependent Drop-downs:** Engineered conditional, cascading data validation lists to ensure user inputs seamlessly match the selected product categories.
 * **Financial Metrics:** Handled volume-weighted pricing calculations using the `SUMPRODUCT` function to isolate the overall Weighted Average Selling Price ($₹39,646.32$).
 
-### 4. Trend Analysis & Data Visualization
+### 5. Trend Analysis & Data Visualization
 * **Conditional Formatting:** Applied formula-driven rules to automatically highlight high-growth months (>15% variance) and identify top-performing retail lines.
 * **Sparklines:** Embedded micro-charts directly alongside the monthly summary tables for cell-level data density and immediate trend visualization.
 
-### 5. Predictive Forecasting
+### 6. Predictive Forecasting
 * Leveraged Excel's native **Triple Exponential Smoothing (ETS)** algorithm to generate a 3-month forward sales projection (Months 13-15).
 * Plotted **Upper Confidence Bounds** (Optimistic Revenue Target) and **Lower Confidence Bounds** (Conservative Floor) to build a robust risk-mitigation and supply-chain planning model.
 
